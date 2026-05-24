@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Checkout Page</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body onload="loadCart()">
+
+  <center>
+    <h1>Your Shopping Cart</h1>
+    <h3><a href="store.html">⬅️ Back to Store</a></h3>
+  </center>
+  <hr>
+
+  <div class="box" style="width: 400px;">
+    <ul id="cart-list">
+      <!-- Cart items go here -->
+    </ul>
+    <h2>Total: $<span id="total-price">0</span></h2>
+    <button onclick="checkout()" style="background-color: green; font-size: 18px;">Pay & Checkout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

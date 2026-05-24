@@ -1,0 +1,46 @@
+body {
+  background-color: #e0f7fa;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.box {
+  background-color: white;
+  border: 2px solid black;
+  padding: 20px;
+  width: 300px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.product-card {
+  background-color: white;
+  border: 2px solid darkblue;
+  width: 200px;
+  padding: 15px;
+  margin: 15px;
+  float: left;
+  text-align: center;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  padding: 8px 15px;
+  border: 2px solid black;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: darkblue;
+}
+
+a {
+  color: darkblue;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
